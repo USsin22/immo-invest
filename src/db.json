@@ -1,0 +1,64 @@
+{
+  "properties": [
+    {
+      "id": 1,
+      "address": "123 Avenue des Champs-Élysées, 75008 Paris",
+      "type": "Appartement",
+      "surface": 85,
+      "monthly_rent": 2500,
+      "charges": 150,
+      "status": "Occupé",
+      "tenant_name": "Jean Dupont",
+      "lease_start_date": "2023-01-15",
+      "acquisition_price": 450000
+    },
+    {
+      "id": 2,
+      "address": "45 Rue de la Paix, 75002 Paris",
+      "type": "Studio",
+      "surface": 30,
+      "monthly_rent": 900,
+      "charges": 80,
+      "status": "Occupé",
+      "tenant_name": "Marie Martin",
+      "lease_start_date": "2023-03-01",
+      "acquisition_price": 180000
+    },
+    {
+      "id": 3,
+      "address": "78 Boulevard Saint-Germain, 75006 Paris",
+      "type": "Maison",
+      "surface": 120,
+      "monthly_rent": 3500,
+      "charges": 200,
+      "status": "Libre",
+      "tenant_name": "",
+      "lease_start_date": "",
+      "acquisition_price": 600000
+    },
+    {
+      "id": 4,
+      "address": "12 Villa des Roses, 92100 Boulogne-Billancourt",
+      "type": "Villa",
+      "surface": 200,
+      "monthly_rent": 5000,
+      "charges": 350,
+      "status": "Occupé",
+      "tenant_name": "Pierre Lefevre",
+      "lease_start_date": "2022-11-01",
+      "acquisition_price": 950000
+    },
+    {
+      "id": 5,
+      "address": "3 Place de la Bourse, 75002 Paris",
+      "type": "Bureau",
+      "surface": 150,
+      "monthly_rent": 4000,
+      "charges": 300,
+      "status": "En travaux",
+      "tenant_name": "",
+      "lease_start_date": "",
+      "acquisition_price": 700000
+    }
+  ]
+}
